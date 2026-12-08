@@ -1,0 +1,18 @@
+{
+  "name": "fapiao-dedup-audit-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency open-source read-only linter detecting duplicate Chinese e-invoice (数电票/VAT) numbers offline (companion CLI to 票盾 InvoiceGuard Local).",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://fapiao.useaitools.cn/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiaomo945/fapiao-dedup-audit-cli.git"
+  },
+  "bin": {
+    "fapiao-dedup-audit": "./bin/fapiao-dedup-audit.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/dedup.test.mjs"
+  }
+}

@@ -17,3 +17,4 @@ node ./bin/fapiao-dedup-audit.mjs --input invoices.json --json
 - 直接解析电子发票 `.pdf` / 多页合集、A4 二/四合一省纸虚线拼版 PDF、3-Sheet 报销台账 `.xlsx` 以及企业 5 机团队授权（含数电电子发票 `¥199/年`）：
   - 官网入口：<https://fapiao.useaitools.cn/>
   - 建行对公转账与开票采购：<https://useaitools.cn/#corporate-procurement>
+  - 同系列开源生态：[标盾开源预检 CLI](https://github.com/xiaomo945/bid-clause-linter-cli) · [WordPress `/llms.txt` GEO 插件](https://github.com/xiaomo945/useaitools-llms-txt-geo) · [KDP Preflight MCP](https://github.com/xiaomo945/kdp-preflight-mcp) · [EU AI Act Article 50 图像溯源检测](https://useaiimage.com/article-50-ai-provenance/)
